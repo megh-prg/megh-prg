@@ -22,7 +22,6 @@ Right now I build coding benchmarks used to evaluate LLMs for **Handshake AI** a
 | **[Fuel-Route API](https://github.com/megh-prg/fuel-route-api)** | Plans the cheapest fuel stops along a US route across 8,151 truck stops, with one external routing call per request. | Django REST, OSRM, Leaflet |
 | **[Prospect Discovery API](https://github.com/megh-prg/prospect-discovery-api)** | Turns a natural-language query into public prospects across platforms; LLM query parsing, per-platform modules that fail independently. | FastAPI, LLM, Google Search API |
 | **[Weather-Aware Routing](https://github.com/megh-prg/weather-aware-routing)** · [Live](https://weather-aware-routing-ten.vercel.app) | Scores truck routes by forecast weather risk along the way and recommends the safest. | Django REST, React, Leaflet |
-| **[ElevateCV AI](https://github.com/megh-prg/elevatecv-ai)** | Résumé vs job-description scoring with a hybrid deterministic + LLM pipeline and a grounding check on AI suggestions. | Python, LLM |
 
 ---
 
