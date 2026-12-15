@@ -18,7 +18,7 @@ Right now I build coding benchmarks used to evaluate LLMs for **Handshake AI** a
 | Project | What it is | Stack |
 |---|---|---|
 | **[Kavach](https://github.com/megh-prg/kavachh)** · [Live](https://kavach-ofnj.onrender.com) | Hindi/English scam-message checker (web, Telegram bot, REST API). Rules + classifier + LLM, screenshots and voice notes. Load-tested at ~150 req/s, 227 tests, CI. | FastAPI, SQLAlchemy, PostgreSQL, Groq LLM, Docker |
-| **[HireTrack](https://github.com/megh-prg/HireTrack)** · [Live](https://hire-track-bay.vercel.app) | Job-search copilot: pulls real jobs, explainable match scores, grounded AI résumé tailoring, application tracking and interview prep. | FastAPI, PostgreSQL, React + TypeScript, Gemini |
+| **[HireTrack](https://github.com/megh-prg/HireTrack)** · [Live](https://hire-track-bay.vercel.app) | Job-search copilot: pulls real jobs, explainable match scores, grounded AI résumé tailoring, application tracking and interview prep. | FastAPI, PostgreSQL (Neon), React + TypeScript, Gemini |
 | **[Fuel-Route API](https://github.com/megh-prg/fuel-route-api)** | Plans the cheapest fuel stops along a US route across 8,151 truck stops, with one external routing call per request. | Django REST, OSRM, Leaflet |
 | **[Prospect Discovery API](https://github.com/megh-prg/prospect-discovery-api)** | Turns a natural-language query into public prospects across platforms; LLM query parsing, per-platform modules that fail independently. | FastAPI, LLM, Google Search API |
 | **[Weather-Aware Routing](https://github.com/megh-prg/weather-aware-routing)** · [Live](https://weather-aware-routing-ten.vercel.app) | Scores truck routes by forecast weather risk along the way and recommends the safest. | Django REST, React, Leaflet |
@@ -38,7 +38,7 @@ Bug fixes to [**Stingray**](https://github.com/StingraySoftware/stingray), a sci
 
 **Languages:** Python, JavaScript, SQL
 **Backend:** FastAPI, Django REST Framework, REST APIs, Pydantic, SQLAlchemy, httpx
-**Databases:** PostgreSQL, SQLite, MongoDB, Redis
+**Databases:** PostgreSQL (Neon), SQLite, MongoDB, Redis
 **AI / GenAI:** LLM integration (OpenAI, Gemini, Groq), prompt engineering, LLM evaluation, prompt-injection defense
 **Testing & DevOps:** pytest, mutation testing, Locust, Docker, GitHub Actions, Linux
 **Frontend:** React.js, HTML, CSS
